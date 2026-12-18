@@ -10,7 +10,7 @@ LinkTracker es un proyecto independiente de portafolio desarrollado bajo [AnduxT
 
 Su propósito es recibir una solicitud HTTP que representa una interacción con un enlace, asociarla con un identificador y almacenar el evento en DynamoDB para su posterior análisis.
 
-> **Estado del proyecto:** Prototipo en desarrollo. La implementación y la configuración de infraestructura están presentes en este repositorio; no se ha verificado un despliegue público operativo, la aprobación de pruebas ni su preparación para producción.
+> **Estado del proyecto:** Prototipo en desarrollo.
 
 ## Alcance implementado
 
