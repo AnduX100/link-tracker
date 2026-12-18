@@ -128,8 +128,6 @@ link-tracker/
 
 ## Configuración de desarrollo
 
-El repositorio declara la versión mayor 3 de Serverless Framework. Los comandos siguientes se proponen para revisar el proyecto; no se han ejecutado contra este repositorio.
-
 Requisitos: Git, Python 3.11, Node.js/npm, una instalación compatible de Serverless Framework v3 y una identidad de desarrollo AWS configurada correctamente si se necesitan resolver variables de AWS. Utiliza una cuenta o rol independiente para desarrollo y no publiques credenciales.
 
 ```bash
