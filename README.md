@@ -10,7 +10,7 @@ LinkTracker is an independent portfolio project developed under [AnduxTech](http
 
 Its purpose is to receive an HTTP request representing a link interaction, associate it with a link identifier and store the event in DynamoDB for subsequent analysis.
 
-> **Project status:** Development prototype. The implementation and infrastructure configuration are present in this repository; a running public deployment, passing tests and production readiness have not been verified.
+> **Project status:** Development prototype.
 
 ## Implemented scope
 
